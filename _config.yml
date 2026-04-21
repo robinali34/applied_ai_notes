@@ -1,8 +1,8 @@
 # Site settings
 title: "Applied AI Notes"
 description: "Structured notes on machine learning, deep learning, LLM systems, and AI engineering."
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # your site's full URL in production
+baseurl: "/applied_ai_notes" # the subpath of your site, e.g. /blog
+url: "https://robinali34.github.io" # your site's full URL in production
 
 # Build settings
 markdown: kramdown
